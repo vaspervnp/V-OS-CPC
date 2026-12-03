@@ -8,7 +8,7 @@ Caprice32's screenshot is 768 x 540: screen pixel (x, y) of mode 1 is
 at (2x, 2y + 14). WINA's frame is at (16, 20), its count of drawings
 (apps/wint, read with V-OS's font as wm_copies_check.py does) at
 (28, 70). The Desktop's files window (SETUP.CFG) is at (100, 130), its
-drive icons from (328, 28). Shots: WINA in front, the Desktop's window
+drive icons from (328, 40). Shots: WINA in front, the Desktop's window
 and icons behind it from their copies (001); the Desktop in front with
 WINA's window on its desk, from its copy (001); WINA in front by a
 click (it draws: 002); the Desktop in front by a click in its window,
@@ -28,7 +28,7 @@ def bar(im):
 def desktop_behind(name, im):
     check(name, "the Desktop's window: its title", pixel(im, 104, 133), BLACK)
     check(name, "the Desktop's window: its inside", pixel(im, 104, 150), WHITE)
-    check(name, "the Desktop's drive icons", pixel(im, 340, 34) != DESK, True)
+    check(name, "the Desktop's drive icons", pixel(im, 340, 46) != DESK, True)
     check(name, 'the desk between them', pixel(im, 290, 200), DESK)
 
 
